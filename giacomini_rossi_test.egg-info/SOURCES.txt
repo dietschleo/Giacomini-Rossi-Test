@@ -1,0 +1,10 @@
+README.md
+pyproject.toml
+setup.py
+giacomini_rossi/__init__.py
+giacomini_rossi/core.py
+giacomini_rossi_test.egg-info/PKG-INFO
+giacomini_rossi_test.egg-info/SOURCES.txt
+giacomini_rossi_test.egg-info/dependency_links.txt
+giacomini_rossi_test.egg-info/requires.txt
+giacomini_rossi_test.egg-info/top_level.txt

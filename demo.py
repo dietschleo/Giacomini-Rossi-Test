@@ -7,7 +7,7 @@ import pandas as pd
 import matplotlib
 matplotlib.use('Agg')  # Use non-interactive backend
 import matplotlib.pyplot as plt
-from Giacomini_Rossi import fluctuation_test
+from giacomini_rossi import fluctuation_test
 
 # Load the test data
 print("Loading test data...")
