@@ -6,11 +6,10 @@ Based on Giacomini and Rossi, â€œForecast Comparisons in Unstable Environments,â
 
 ## Repository contents
 
-- `Giacomini_Rossi.py`: main implementation, including `fluctuation_test`
+- `giacomini_rossi/`: Python package containing the implementation
 - `demo.py`: example script using the included data
 - `giacross_test_data.csv`: sample forecast comparison data
-- `requirements.txt`: Python dependencies
-- `setup.py`: package metadata
+- `pyproject.toml`: modern Python package configuration
 
 ## Installation
 
@@ -19,22 +18,28 @@ Clone the repository:
 ```bash
 git clone https://github.com/dietschleo/Giacomini-Rossi-Test.git
 cd Giacomini-Rossi-Test
-````
-
-Install dependencies:
-
-```bash
-pip install -r requirements.txt
 ```
 
-The main dependencies are NumPy, pandas, statsmodels, SciPy, and scikit-learn. ([GitHub][1])
+Install the package:
+
+```bash
+pip install -e .
+```
+
+Or for a regular installation:
+
+```bash
+pip install .
+```
+
+The main dependencies are NumPy, pandas, statsmodels, SciPy, and scikit-learn.
 
 ## Basic usage
 
 Import the test function:
 
 ```python
-from Giacomini_Rossi import fluctuation_test
+from giacomini_rossi import fluctuation_test
 ```
 
 Prepare two forecast loss series. For example, squared forecast errors:
